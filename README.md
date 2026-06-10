@@ -1,4 +1,4 @@
-A lightweight proxy network (LPN) to predict the contribution of each view,
+A lightweight proxy network (LPN) to predict the contribution of each view.
 
 | Layer                  | Input           | Output      | Kernel            |
 | ---------------------- | --------------- | ----------- | ----------------- |
@@ -18,7 +18,7 @@ Each ED employs the following local AI model to extract features from its observ
 | MaxPool      | [B, 16, 16, 16] | [B, 16, 8, 8]   | MaxPool 2×2                   |
 
 
-Server with edge AI
+Server with edge AI.
 
 | Layer                  | Input            | Output           | Kernel                                |
 | ---------------------- | ---------------- | ---------------- | ------------------------------------- |
